@@ -1,5 +1,7 @@
 # Sepetİzi · Customer Repurchase Prediction
 
+**[▶ Open live demo](https://sepetizi-4-analytics.cleanarmadillo32.chatgpt.site/)** · Try the Turkish dashboard with sample data in your browser. No download required.
+
 [🇹🇷 Türkçe](README.tr.md) · [All 16 benchmark runs](benchmark.csv) · [Risk validation](risk_validation.csv) · [Survival estimates](survival.csv)
 
 **Which customers might return in 60 days, and would a discount pay for itself?** Sepetİzi is a retail decision-support project combining Python, SQLite and an offline browser dashboard. It connects customer segmentation, probability forecasts and the cost of discounting purchases that would have happened anyway.

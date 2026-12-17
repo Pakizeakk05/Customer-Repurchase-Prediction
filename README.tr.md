@@ -1,5 +1,7 @@
 # Sepetİzi · Müşterinin tekrar alışveriş yapma olasılığı
 
+**[▶ Canlı demoyu aç](https://sepetizi-4-analytics.cleanarmadillo32.chatgpt.site/)** · Örnek mağaza verileriyle paneli tarayıcında dene. İndirme gerekmez.
+
 [English README](README.md) · [Tüm deneyler](benchmark.csv) · [Risk testi](risk_validation.csv)
 
 Mağaza yöneticisi hangi müşterilere ulaşmalı ve indirim maliyetini karşılayabilir mi? Sepetİzi geçmiş alışverişlerden 60 günlük dönüş olasılığı üretir. Kampanya kararında zaten satın alacak kişilere verilen indirimin maliyetini de hesaba katar.
